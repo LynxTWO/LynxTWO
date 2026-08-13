@@ -34,4 +34,12 @@ I like ambitious plans, small reviewable changes, deterministic verification, an
 
 I use AI heavily, but generated work gets no exemption from builds, tests, runtime checks, or maintenance.
 
-I'm especially interested in systems that let AI do more while making it harder for AI to quietly create a maintenance nightmare.
+## Why tool discipline matters
+
+Civil engineering taught me that a correct drawing or a passing calculation does not, by itself, make a structure safe. Instruments must be calibrated, assumptions declared, loads and tolerances understood, and the finished work inspected in the field.
+
+Rehabilitation counseling taught me the same lesson in a different setting. An assessment, plan, or intervention is a tool—not a substitute for listening, context, consent, professional judgment, or checking whether someone is actually being helped.
+
+Software is no different. A green build, successful exit code, or confident AI response is evidence, not proof. Good tool discipline means constraining scope, understanding side effects, preserving user-owned state, and verifying the real outcome.
+
+AI makes this more urgent, not more unique. Automation can repeat one unchecked assumption faster and across a much larger surface. I want systems that let AI do more while making it harder for AI to quietly create a maintenance nightmare.
